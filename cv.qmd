@@ -8,13 +8,17 @@ For my comprehensive CV, click [here](files/CV_SuehyunKim.pdf).
 ## Education
 
 ::: {.bulleted-mortarboard}
+- **Ph.D. in Statistics**    
+    Stanford University   
+    2026–2031 *(expected)*
+
 - **M.S. in Statistics**    
     Seoul National University   
-    *2024–2026 (expected)*  
+    2024–2026
     
 - **B.S. in Mathematical Sciences and Statistics**    
-  Seoul National University   
-  *2019–2024*, *Summa Cum Laude*  
+    Seoul National University   
+    2019–2024, *Summa Cum Laude*  
 :::
 
 ## Awards and Honors
@@ -33,12 +37,18 @@ For my comprehensive CV, click [here](files/CV_SuehyunKim.pdf).
 
 ## Teaching
 
+Teaching experience at Stanford University
+
+- Winter 2027: **Bayesian Statistics (STATS 270/370)**, Course Assistant
+
+- Autumn 2026: **Introduction to Statistics for Engineering and the Sciences (STATS 110)**, Teaching Assistant
+
 Teaching experience at Seoul National University
 
 - Spring 2026: **Regression Analysis and Lab. (326.313)**, Teaching Assistant
 
 - Winter 2024: **Freshman Pre-College Course in Statistics**, Teaching Assistant
 
-- Fall 2024: **Data Analysis and Lab. (M1399.001400)**, Teaching Assistant
+- Autumn 2024: **Data Analysis and Lab. (M1399.001400)**, Teaching Assistant
 
 - Spring 2024: **Statistics (F32.102)**, Peer Tutor

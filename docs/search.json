@@ -32,7 +32,7 @@
     "href": "index.html",
     "title": "Suehyun Kim",
     "section": "",
-    "text": "Hi, I’m Suehyun Kim (김수현).\nI am a master’s student in Statistics at Seoul National University, working under the supervision of Professor Kwonsang Lee. My current research focuses on causal inference, exploring both its theoretical aspects and practical applications. My specific interests encompass, but are not limited to, the following topics:\n\nRobust estimation of causal effects.\nCausal inference in complex datasets: non-iid, non-Euclidean, high dimensional.\nGeneralizability and transportability.\n\nMore broadly, I am interested in topics that are meaningful in their own right or can be integrated with causal approaches, including:\n\nGeneralizability of statistical algorithms, inference under distributional shifts, transfer learning, meta-learning.\nOptimal transport theory and its applications.\n\nI completed my undergraduate studies in Mathematical Sciences and Statistics at Seoul National University, where I developed a strong foundation in mathematical theory and gained early research experience.\nIf you have any questions or opportunities for collaboration, please don’t hesitate to reach out: suehyunkim at snu dot ac dot kr"
+    "text": "Hi, I’m Suehyun Kim (김수현).\nI am a first-year PhD student in Statistics at Stanford University. My research interests lie in statistical and machine learning problems that can be connected to and complement causal approaches, as well as those that are interesting in their own right. These include, but are not limited to, the following topics:\n\nAssumption-lean and robust methods for causal inference.\nGeneralizability of causal and predictive models, inference under distribution shifts.\nStatistical inference in complex datasets: non-iid, non-Euclidean, high dimensional.\n\nBefore joining Stanford, I completed my M.S. in Statistics at Seoul National University, where I was advised by Professor Kwonsang Lee. I received my B.S. in Mathematical Sciences and Statistics from Seoul National University.\nIf you have any questions or opportunities for collaboration, please don’t hesitate to reach out: suehyun at stanford dot edu"
   },
   {
     "objectID": "posts/overlap/overlap.html",
@@ -102,7 +102,7 @@
     "href": "cv.html#education",
     "title": "Curriculum Vitae",
     "section": "Education",
-    "text": "Education\n\n\nM.S. in Statistics\nSeoul National University\n2024–2026 (expected)\nB.S. in Mathematical Sciences and Statistics\nSeoul National University\n2019–2024, Summa Cum Laude"
+    "text": "Education\n\n\nPh.D. in Statistics\nStanford University\n2026–2031 (expected)\nM.S. in Statistics\nSeoul National University\n2024–2026\nB.S. in Mathematical Sciences and Statistics\nSeoul National University\n2019–2024, Summa Cum Laude"
   },
   {
     "objectID": "cv.html#awards-and-honors",
@@ -116,6 +116,6 @@
     "href": "cv.html#teaching",
     "title": "Curriculum Vitae",
     "section": "Teaching",
-    "text": "Teaching\nTeaching experience at Seoul National University\n\nSpring 2026: Regression Analysis and Lab. (326.313), Teaching Assistant\nWinter 2024: Freshman Pre-College Course in Statistics, Teaching Assistant\nFall 2024: Data Analysis and Lab. (M1399.001400), Teaching Assistant\nSpring 2024: Statistics (F32.102), Peer Tutor"
+    "text": "Teaching\nTeaching experience at Stanford University\n\nWinter 2027: Bayesian Statistics (STATS 270/370), Course Assistant\nAutumn 2026: Introduction to Statistics for Engineering and the Sciences (STATS 110), Teaching Assistant\n\nTeaching experience at Seoul National University\n\nSpring 2026: Regression Analysis and Lab. (326.313), Teaching Assistant\nWinter 2024: Freshman Pre-College Course in Statistics, Teaching Assistant\nAutumn 2024: Data Analysis and Lab. (M1399.001400), Teaching Assistant\nSpring 2024: Statistics (F32.102), Peer Tutor"
   }
 ]

@@ -1,6 +1,6 @@
 ---
 title: "Suehyun Kim"
-subtitle: "Master’s student in Statistics at Seoul National University"
+subtitle: "PhD Student in Statistics at Stanford University"
 # pagetitle: "About"
 image: "files/images/bio-photo.jpeg"
 page-navigation: false
@@ -14,10 +14,10 @@ about:
   image-width: 8em
   image-shape: rounded
   links:
-    - icon: flask
-      href: https://causal.snu.ac.kr
+    # - icon: flask
+    #   href: https://causal.snu.ac.kr
     - icon: envelope
-      href: mailto:suehyunkim@snu.ac.kr    
+      href: mailto:suehyun@stanford.edu    
     - icon: mortarboard-fill
       href: https://scholar.google.com/citations?hl=en&user=0OYTg4wAAAAJ
     - icon: linkedin
@@ -50,19 +50,14 @@ resources:
 
 Hi, I’m **Suehyun Kim (김수현)**.
 
-I am a master’s student in Statistics at [Seoul National University](https://en.snu.ac.kr/), working under the supervision of Professor [Kwonsang Lee](https://causal.snu.ac.kr/). My current research focuses on causal inference, exploring both its theoretical aspects and practical applications. My specific interests encompass, but are not limited to, the following topics:
+I am a first-year PhD student in Statistics at Stanford University. My research interests lie in statistical and machine learning problems that can be connected to and complement causal approaches, as well as those that are interesting in their own right. These include, but are not limited to, the following topics:
 
-- Robust estimation of causal effects.
-- Causal inference in complex datasets: non-iid, non-Euclidean, high dimensional.
-- Generalizability and transportability.
+- Assumption-lean and robust methods for causal inference.
+- Generalizability of causal and predictive models, inference under distribution shifts.
+- Statistical inference in complex datasets: non-iid, non-Euclidean, high dimensional.
 
-More broadly, I am interested in topics that are meaningful in their own right or can be integrated with causal approaches, including:
+Before joining Stanford, I completed my M.S. in Statistics at Seoul National University, where I was advised by Professor [Kwonsang Lee](https://causal.snu.ac.kr/). I received my B.S. in Mathematical Sciences and Statistics from Seoul National University.
 
-- Generalizability of statistical algorithms, inference under distributional shifts, transfer learning, meta-learning.
-- Optimal transport theory and its applications.
-
-I completed my undergraduate studies in Mathematical Sciences and Statistics at Seoul National University, where I developed a strong foundation in mathematical theory and gained early research experience.
-
-If you have any questions or opportunities for collaboration, please don’t hesitate to reach out: `suehyunkim at snu dot ac dot kr`
+If you have any questions or opportunities for collaboration, please don’t hesitate to reach out: `suehyun at stanford dot edu`
 
 :::
