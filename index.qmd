@@ -56,7 +56,7 @@ I am a first-year PhD student in Statistics at Stanford University. My research 
 - Generalizability of causal and predictive models, inference under distribution shifts.
 - Statistical inference in complex datasets: non-iid, non-Euclidean, high dimensional.
 
-Before joining Stanford, I completed my M.S. in Statistics at Seoul National University, where I was advised by Professor [Kwonsang Lee](https://causal.snu.ac.kr/). I received my B.S. in Mathematical Sciences and Statistics from Seoul National University.
+Before joining Stanford, I completed my MS in Statistics at Seoul National University, where I was advised by Professor [Kwonsang Lee](https://causal.snu.ac.kr/). I received my BS in Mathematical Sciences and BS in Statistics from Seoul National University.
 
 If you have any questions or opportunities for collaboration, please don’t hesitate to reach out: `suehyun at stanford dot edu`
 
